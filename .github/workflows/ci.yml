@@ -23,7 +23,9 @@ jobs:
           from pathlib import Path
           contract = json.loads(Path("plugin-contract.json").read_text())
           assert f'version = "{contract["pluginVersions"]["intellij"]}"' in Path("build.gradle.kts").read_text()
-          assert contract["mcpPackage"] in Path("src/main/kotlin/ai/yaaif/jetbrains/ConfigureMcpBridgeAction.kt").read_text()
+          entry = json.loads(Path("src/main/resources/mcp-entry.json").read_text())
+          pin = contract.get("launcherPackages", {}).get("intellij", contract["mcpPackage"])
+          assert entry == {"command": "npx", "args": ["-y", pin, "--client", "intellij"]}
           for skill in contract["coreSkills"]:
               assert Path("src/main/resources/skills", skill, "SKILL.md").is_file(), skill
           PY

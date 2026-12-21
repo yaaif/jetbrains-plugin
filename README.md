@@ -1,12 +1,12 @@
 # YAAIF for IntelliJ IDEA
 
-Build and install the plugin with the matching 1.7.0 npx installer (Java 21+):
+The IDE launcher uses the published `@yaaif/platform-mcp@1.3.7` bridge. To build and install this plugin with the prepared 1.7.0 installer, run the following from a built platform-mcp checkout.
 
 ```bash
-npx -y @yaaif/platform-mcp@1.7.0 --install --client intellij
+node dist/cli.js --install --client intellij --plugin-src /path/to/jetbrains-plugin
 ```
 
-This downloads the 1.7.0 source, runs the bundled Gradle wrapper, and installs
+The installer runs the bundled Gradle wrapper, and installs
 `yaaif-jetbrains.jar` into the newest detected IntelliJ plugins directory after
 backing up an existing jar. Use `--jetbrains-plugins-dir DIR` to select another
 installation, `--gradle-path PATH` to override the wrapper, or `--build-only` to
