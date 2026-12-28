@@ -1,6 +1,6 @@
 # YAAIF for IntelliJ IDEA
 
-The IDE launcher uses the published `@yaaif/platform-mcp@1.3.7` bridge. To build and install this plugin with the prepared 1.7.0 installer, run the following from a built platform-mcp checkout.
+The IDE launcher uses the published `@yaaif/platform-mcp@1.7.1` bridge. To build and install this plugin with a local build of the installer, run the following from a built platform-mcp checkout.
 
 ```bash
 node dist/cli.js --install --client intellij --plugin-src /path/to/jetbrains-plugin
@@ -10,7 +10,7 @@ The installer runs the bundled Gradle wrapper, and installs
 `yaaif-jetbrains.jar` into the newest detected IntelliJ plugins directory after
 backing up an existing jar. Use `--jetbrains-plugins-dir DIR` to select another
 installation, `--gradle-path PATH` to override the wrapper, or `--build-only` to
-leave `build/libs/yaaif-jetbrains-1.7.0-base.jar` without modifying the IDE.
+leave `build/libs/yaaif-jetbrains-1.7.1-base.jar` without modifying the IDE.
 Successful updates remove superseded YAAIF jars and backups from the active
 plugins directory and move them to `~/.yaaif/intellij/plugin-backups/`; use
 `--keep-old-versions` to retain them. Failed installation or verification restores the previous jar from its backup.

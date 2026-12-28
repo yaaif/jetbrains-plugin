@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.7.1
+
+- Start `@yaaif/platform-mcp` 1.7.1. 1.7.0 still started 1.3.7.
+
 ## 1.7.0
 
 - Align the plugin and MCP bridge with platform 1.7.0.
