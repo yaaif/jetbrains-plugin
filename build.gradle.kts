@@ -12,16 +12,35 @@ repositories {
 }
 
 dependencies {
-  intellijPlatform { intellijIdeaCommunity("2024.3.5") }
+  intellijPlatform {
+    intellijIdeaCommunity("2024.3.5")
+    pluginVerifier()
+    zipSigner()
+  }
 }
 
 intellijPlatform {
+  signing {
+    certificateChain = providers.environmentVariable("CERTIFICATE_CHAIN")
+    privateKey = providers.environmentVariable("PRIVATE_KEY")
+    password = providers.environmentVariable("PRIVATE_KEY_PASSWORD")
+  }
+  publishing {
+    token = providers.environmentVariable("PUBLISH_TOKEN")
+  }
+  pluginVerification {
+    ides {
+      ide("IC", "2024.3.5")
+      recommended()
+    }
+  }
   pluginConfiguration {
     id = "ai.yaaif.jetbrains"
     name = "YAAIF Platform"
     version = project.version.toString()
     vendor {
-      name = "YAAIF"
+      name = "BeezLabs US Inc"
+      email = "kn@beezlabs.com"
       url = "https://yaaif.ai"
     }
     ideaVersion {

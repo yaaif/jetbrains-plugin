@@ -1,9 +1,9 @@
 <idea-plugin>
   <id>ai.yaaif.jetbrains</id>
   <name>YAAIF Platform</name>
-  <vendor url="https://yaaif.ai">YAAIF</vendor>
+  <vendor url="https://yaaif.ai" email="kn@beezlabs.com">BeezLabs US Inc</vendor>
   <description><![CDATA[
-    Connects JetBrains AI Assistant to the YAAIF platform and receives Admin UI handoffs.
+    Connect JetBrains AI Assistant to YAAIF to plan, build and operate agents, skills, MCP servers and ambient workflows. Requires an accessible YAAIF platform, Node.js 20+ and AI Assistant. Author: Karthikeyan Venkatesan (kn@beezlabs.com).
   ]]></description>
 
   <depends>com.intellij.modules.platform</depends>

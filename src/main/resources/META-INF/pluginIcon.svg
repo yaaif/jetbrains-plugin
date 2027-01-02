@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="gold" x1="510" y1="600" x2="928" y2="154" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#B77700"/><stop offset=".56" stop-color="#F7B512"/><stop offset=".79" stop-color="#FFD66B"/><stop offset="1" stop-color="#CB8700"/>
+    </linearGradient>
+    <linearGradient id="stem" x1="272" y1="253" x2="565" y2="870" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#009899"/><stop offset=".45" stop-color="#00676D"/><stop offset="1" stop-color="#00343D"/>
+    </linearGradient>
+    <radialGradient id="teal" cx="311" cy="278" r="350" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#17D2CF"/><stop offset=".5" stop-color="#08BABB"/><stop offset="1" stop-color="#007A83"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#gold)" d="M510 435C608 261 762 183 928 154 897 256 845 325 718 384 622 428 570 509 568 612Z"/>
+  <path fill="url(#stem)" d="M97 161C278 191 432 290 510 434 551 506 568 557 569 611V871C491 867 432 811 432 737V600C431 493 374 425 278 380 171 331 120 291 97 161Z"/>
+  <path fill="url(#teal)" d="M97 161C278 191 432 290 510 434 551 506 568 557 569 611 544 507 471 452 369 410 291 377 211 359 164 308 127 269 109 223 97 161Z"/>
+</svg>
